@@ -5,22 +5,22 @@ permalink: /publications/
 ---
 
 # 2026
-
-1. C. Cheng, Y. He, X. Cao, S. Xiang, Y. Fang, M. Wang, Z. Shao, Y. Yao, H. Huang, S. Xu, X. Luo, **X. Zong**, W. Wang, X. Hao, M. Wang, *Multi-omics insights into the genetic and proteomic architecture of white matter free water and its role in neurovascular integrity*, Proc Natl Acad Sci, in press.
-1. H. Wu, B. Zhao, Y. Zhou, C. Duan, Y. Li, X. Lou, **X. Zong**, *Evaluation of FatNav-based prospective motion correction for perivascular space imaging with T2-weighted MRI at 7T*, NMR in Biomedicine, in press. 
-2. X. Wang, J. Hu, C. Duan, Y. Xiong, **X. Zong**, Y. Wu, L. Zhang, X. Bian, S. Wang, H. Lu, B. Zhao, Z. Li, J. Sun, Z. Dong, X. Lou, *Multimodal 7T MRI reveals subcortical structural, functional, iron accumulation, and glymphatic abnormalities in chronic migraine*, Cephalalgia, in press.
-1. Z. Dong, T. Yu, B. Zhao, Y. Zhou, X. Yao, J. Zhu, S. Qiu, **X. Zong**，*Fast Prospective Motion Correction for MRI Based on Electromagnetic Induction Coils with Low Footprint and In-place Calibration*, IEEE Trans. on Biomedical Engineering, [doi:10.1109/TBME.2026.3710934.](https://ieeexplore.ieee.org/abstract/document/11596563)
-2. M. Jia, B. Zhao, T. Yu, J. Zhu, X. Zhang, H. Peng, X. Ye, Y. Zhou, R. Xie, X. Zhang, H. Zhang, **X. Zong**, *Prospective Motion Correction with Data Reacquisition Based on Fat Navigators for T1-Weighted Brain MRI at 3 T*, Medical & Biological Engineering & Computing, [doi:10.1007/s11517-026-03622-z.](https://link.springer.com/article/10.1007/s11517-026-03622-z)
+1.	Y. Lin, **X. Zong**, *High-Permittivity Material Enhanced 5 T TOF Imaging of Penetrating Arteries in Cerebral White Matter: Quantitative Evaluation and B1−-Oriented Optimization*, Magn. Reson. Med., in press.
+1. C. Cheng, Y. He, X. Cao, S. Xiang, Y. Fang, M. Wang, Z. Shao, Y. Yao, H. Huang, S. Xu, X. Luo, **X. Zong**, W. Wang, X. Hao, M. Wang, *Multi-omics insights into the genetic and proteomic architecture of white matter free water and its role in neurovascular integrity*, Proc Natl Acad Sci, [123(46):e2611353123 (2026).](https://sage.cnpereading.com/doi/10.1177/03331024261485487)
+1. H. Wu, B. Zhao, Y. Zhou, C. Duan, Y. Li, X. Lou, **X. Zong**, *Evaluation of FatNav-based prospective motion correction for perivascular space imaging with T2-weighted MRI at 7T*, NMR in Biomedicine, [39(10):e70394 (2026).](https://doi.org/10.1002/nbm.70394) 
+2. X. Wang, J. Hu, C. Duan, Y. Xiong, **X. Zong**, Y. Wu, L. Zhang, X. Bian, S. Wang, H. Lu, B. Zhao, Z. Li, J. Sun, Z. Dong, X. Lou, *Multimodal 7T MRI reveals subcortical structural, functional, iron accumulation, and glymphatic abnormalities in chronic migraine*, Cephalalgia, 46(9):3331024261485487 (2026).
+1. Z. Dong, T. Yu, B. Zhao, Y. Zhou, X. Yao, J. Zhu, S. Qiu, **X. Zong**，*Fast Prospective Motion Correction for MRI Based on Electromagnetic Induction Coils with Low Footprint and In-place Calibration*, IEEE Trans. on Biomedical Engineering, [in press](https://ieeexplore.ieee.org/abstract/document/11596563)
+2. M. Jia, B. Zhao, T. Yu, J. Zhu, X. Zhang, H. Peng, X. Ye, Y. Zhou, R. Xie, X. Zhang, H. Zhang, **X. Zong**, *Prospective Motion Correction with Data Reacquisition Based on Fat Navigators for T1-Weighted Brain MRI at 3 T*, Medical & Biological Engineering & Computing, [64:3265 (2026)](https://link.springer.com/article/10.1007/s11517-026-03622-z).
 3. G. Lao, **X. Zong**, C. Liu, X. Wang, Y. Zhang, H. Wei, *Motion-compensated implicit neural modeling for 3D multiparametric quantitative MRI*, Medical Image Analysis, 113:104208 (2026).
-3. J. Lu, T. Yu, S. Wei, Y. Lin, J. Ning, J. Ai, W. Zhang, J. Zhu, S. Qiu, **X. Zong**, *Visibility of Penetrating Arteries within Perivascular Spaces in White Matter at 5 T*, Biomedical Engineering Communications, [doi:10.53388/BMEC2026038](http://doi.org/10.53388/BMEC2026038).
-4. J. Ning, Y. Li, X. Lin, **X. Zong**, *Effects of acupoint pressure stimulation on the fatigue recovery ability of the calf muscle*, European Journal of Applied Physiology, [doi:10.1007/s00421-026-06185-x](http://doi.org/10.1007/s00421-026-06185-x).
+3. J. Lu, T. Yu, S. Wei, Y. Lin, J. Ning, J. Ai, W. Zhang, J. Zhu, S. Qiu, **X. Zong**, *Visibility of Penetrating Arteries within Perivascular Spaces in White Matter at 5 T*, Biomedical Engineering Communications, [5(6):38 (2026)](http://doi.org/10.53388/BMEC2026038).
+4. J. Ning, Y. Li, X. Lin, **X. Zong**, *Effects of acupoint pressure stimulation on the fatigue recovery ability of the calf muscle*, European Journal of Applied Physiology, [126:3565–3574 (2026)](http://doi.org/10.1007/s00421-026-06185-x).
 5. J. Zhang, X. Kong, X. Lin, Y. Li, J. Zhang, **X. Zong**, *Deep learning-based perfusion quantification and large vessel exclusion for renal multi-TI arterial spin labelling MRI*, Magnetic Resonance Imaging, 126:110573 (2026).
 
 # 2025
 
 1.	X. Wang, Y. Xiong, X. Liu, **X. Zong**, C. Duan, Y. Wu, X. Bian, S. Wang, J. Hu, L. Zhang, H. Lu, B. Zhao, J. Huang, Y. Li, Z. Li, Z. Dong, X. Lou，*Subcortical nuclei and glymphatic system alterations in migraine with aura: a comparative 7T multimodal MRI analysis*, J Headache Pain, 27(1):22 (2025).
 2.	T. Yu, S. Wei, J. Zhu, X. Ye, and **X. Zong**, *Posture Dependence of Cerebral Spinal Fluid and Blood Flow by Phase Contrast MRI at 3T*, NMR in Biomedicine, 38:e70157 (2025).
-6.	W. Zeng, Y. Li, J. Zhang, T. Chen, K. Wu, **X. Zong**, *A deep learning approach for quantifying CT perfusion parameters in stroke*, Biomed Phys Eng Express, 11(3). doi: 10.1088/2057-1976/adc9b6, (2025).
+6.	W. Zeng, Y. Li, J. Zhang, T. Chen, K. Wu, **X. Zong**, *A deep learning approach for quantifying CT perfusion parameters in stroke*, Biomed Phys Eng Express, 11(3):035015, (2025).
 7.	B. Zhao, Y. Zhou, **X. Zong**, *Accuracies of four simulation approaches in reproducing motion artifacts and morphometric parameter biases*, Magnetic Resonance Materials in Physics, Biology and Medicine, 38:845, (2025).
 8.	Y. Zhou, B. Zhao, J. Moore, **X. Zong**, *Automatic Segmentation and Diameter Measurement of Deep Medullary Veins*, Magn. Reson. Med., 93:1380-1393 (2025).
 
