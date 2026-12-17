@@ -5,7 +5,7 @@ permalink: /publications/
 ---
 
 # 2026
-1.	Y. Lin, **X. Zong**, *High-Permittivity Material Enhanced 5 T TOF Imaging of Penetrating Arteries in Cerebral White Matter: Quantitative Evaluation and B1−-Oriented Optimization*, Magn. Reson. Med., in press.
+1.	Y. Lin, **X. Zong**, *High-Permittivity Material Enhanced 5 T TOF Imaging of Penetrating Arteries in Cerebral White Matter: Quantitative Evaluation and B1−-Oriented Optimization*, Magn. Reson. Med., [in press.](https://doi.org/10.1002/mrm.70721)
 1. C. Cheng, Y. He, X. Cao, S. Xiang, Y. Fang, M. Wang, Z. Shao, Y. Yao, H. Huang, S. Xu, X. Luo, **X. Zong**, W. Wang, X. Hao, M. Wang, *Multi-omics insights into the genetic and proteomic architecture of white matter free water and its role in neurovascular integrity*, Proc Natl Acad Sci, [123(46):e2611353123 (2026).](https://sage.cnpereading.com/doi/10.1177/03331024261485487)
 1. H. Wu, B. Zhao, Y. Zhou, C. Duan, Y. Li, X. Lou, **X. Zong**, *Evaluation of FatNav-based prospective motion correction for perivascular space imaging with T2-weighted MRI at 7T*, NMR in Biomedicine, [39(10):e70394 (2026).](https://doi.org/10.1002/nbm.70394) 
 2. X. Wang, J. Hu, C. Duan, Y. Xiong, **X. Zong**, Y. Wu, L. Zhang, X. Bian, S. Wang, H. Lu, B. Zhao, Z. Li, J. Sun, Z. Dong, X. Lou, *Multimodal 7T MRI reveals subcortical structural, functional, iron accumulation, and glymphatic abnormalities in chronic migraine*, Cephalalgia, 46(9):3331024261485487 (2026).
